@@ -13,10 +13,6 @@ public class CuentaCorriente extends Cuenta implements Iextraible,ICancelables {
 		this.estaActiva=true;
 	}
 
-	 
-
-	
- 
 
 	@Override
 	public Boolean extraer(Double monto) {
@@ -29,9 +25,6 @@ public class CuentaCorriente extends Cuenta implements Iextraible,ICancelables {
 		}
 		return seExtrajo;
 	}
-
-
-
 
 
 
